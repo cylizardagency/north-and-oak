@@ -1,0 +1,81 @@
+// NORTH & OAK — current listings
+// Hand-curated unique luxury imagery, no duplicates across pages.
+export const HOUSES = [
+  {
+    slug: 'linden-house',
+    n: '01',
+    title: 'Linden House',
+    tagline: 'A modernist private estate set behind a hedge. Pool, gardens, and a kitchen rebuilt from scratch in 2023.',
+    location: 'Greenwich, Connecticut',
+    img: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2600&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=85',
+      'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1900&q=85',
+      'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=1900&q=85',
+    ],
+    desc: 'Six bedrooms, a forty-foot lap pool, a kitchen rebuilt by a small team in 2023. Quiet road, walkable to town.',
+    long: 'Linden House sits on three quarters of an acre on a quiet residential road ten minutes from Greenwich Avenue. The exterior was extended in 2019, the interior reopened in 2023 after fourteen months of work. Floor-to-ceiling glass on the south wall opens to a single-piece travertine terrace and a forty-foot lap pool. The kitchen was rebuilt by a Connecticut team of three, with appliances from Gaggenau and a single slab of honed Calacatta for the island. The yard was redesigned by a New Canaan landscape practice in 2024. Move-in ready, with permits on file.',
+    specs: [
+      ['Bedrooms', '6'],
+      ['Bathrooms', '5 full, 2 half'],
+      ['Interior', '520 m²'],
+      ['Land', '0.75 acres'],
+      ['Year built', '2019 (refit 2023)'],
+      ['Taxes', '$48,200 / year'],
+    ],
+    price: '$8.9M',
+    ghost: 'linden',
+  },
+  {
+    slug: 'driftwood',
+    n: '02',
+    title: 'Driftwood',
+    tagline: 'A single-story coastal modernist on a private bluff. One wall of glass, the Pacific the entire view.',
+    location: 'Carmel-by-the-Sea, California',
+    img: 'https://images.unsplash.com/photo-1597211833712-5e41faa202ea?auto=format&fit=crop&w=2600&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=2200&q=85',
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=85',
+      'https://images.unsplash.com/photo-1564078516393-cf04bd966897?auto=format&fit=crop&w=1900&q=85',
+    ],
+    desc: 'Three bedrooms, polished concrete floors, a clear line from the front door through the courtyard to the water.',
+    long: 'Driftwood was designed in 2018 by a small Marin County practice for a writer who used it nine months of the year. The plan is simple: a long single-story bar wrapped around a central courtyard, with a clear sightline from the front entry straight through to the Pacific. Floor-to-ceiling glass on three sides. Polished concrete floors with hydronic heat. The kitchen and the primary bath were both featured in Dwell in 2020. Sold furnished by arrangement.',
+    specs: [
+      ['Bedrooms', '3'],
+      ['Bathrooms', '3'],
+      ['Interior', '224 m²'],
+      ['Land', '0.4 acres'],
+      ['Year built', '2018'],
+      ['HOA', 'None'],
+    ],
+    price: '$6.4M',
+    ghost: 'drift',
+  },
+  {
+    slug: 'cliffside',
+    n: '03',
+    title: 'Cliffside',
+    tagline: 'A six-bedroom mountain modern. Cantilevered over the valley, glass on three sides, ski-in.',
+    location: 'Park City, Utah',
+    img: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=2600&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2200&q=85',
+      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1900&q=85',
+      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1900&q=85',
+    ],
+    desc: 'Built into the slope above Deer Valley. A double-height main room. Ski-in, ski-out from the lower level.',
+    long: 'Cliffside is one of the last new builds permitted on its ridge. The structure is anchored at the back, cantilevered over the valley at the front, with the main living space suspended thirty feet above the slope. A double-height main room opens to a south-facing terrace. The mudroom on the lower level connects directly to a private trail that joins the Empire run after about forty meters. Six bedrooms, a media room, and a guest apartment with its own entrance.',
+    specs: [
+      ['Bedrooms', '6 + guest apartment'],
+      ['Bathrooms', '7'],
+      ['Interior', '720 m²'],
+      ['Land', '2.8 acres'],
+      ['Year built', '2022'],
+      ['Slope access', 'Direct, Empire trail'],
+    ],
+    price: '$22.5M',
+    ghost: 'cliff',
+  },
+]
+
+export const findHouse = (slug) => HOUSES.find((h) => h.slug === slug)
